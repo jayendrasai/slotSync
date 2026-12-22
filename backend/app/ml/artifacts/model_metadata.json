@@ -1,0 +1,26 @@
+{
+  "algorithm": "GradientBoostingRegressor",
+  "features": [
+    "queue_length",
+    "active_officers",
+    "service_type_encoded",
+    "avg_processing_duration",
+    "time_of_day_hour"
+  ],
+  "mae": 5.022,
+  "rmse": 7.699,
+  "r2": 0.9895,
+  "syntheticSamples": 3000,
+  "historicalSamples": 0,
+  "totalTrainingSamples": 2400,
+  "testSamples": 600,
+  "featureImportances": {
+    "queue_length": 0.4731,
+    "active_officers": 0.3535,
+    "service_type_encoded": 0.0001,
+    "avg_processing_duration": 0.1712,
+    "time_of_day_hour": 0.0022
+  },
+  "trainedAt": "2026-12-22T19:00:15.205258+00:00",
+  "trainDurationMs": 713.43
+}

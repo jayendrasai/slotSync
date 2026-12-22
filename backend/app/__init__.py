@@ -1,0 +1,1 @@
+"""SlotSync FastAPI backend package."""
